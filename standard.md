@@ -1,5 +1,3 @@
-# standard
-
 We will use the PEP 8 standard
 
 
